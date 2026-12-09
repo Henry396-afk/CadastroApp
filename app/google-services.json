@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1081976428934",
+    "project_id": "cadastroapp-a8278",
+    "storage_bucket": "cadastroapp-a8278.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1081976428934:android:3365a4ba5f0db5531a7407",
+        "android_client_info": {
+          "package_name": "com.example.cadastroapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwfsWby-o87GZpKwEK_Dn_6BxV5dQ2Evg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
